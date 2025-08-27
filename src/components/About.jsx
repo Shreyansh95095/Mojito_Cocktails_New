@@ -1,7 +1,6 @@
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import { SplitText } from 'gsap/all'
-import React from 'react'
 
 const About = () => {
 
@@ -32,9 +31,8 @@ const About = () => {
             opacity: 0,
             duration: 1,
             ease: 'power1.inOut',
-            stagger: 0.04
-
-         }, '-=0.5' )
+            stagger: 0.08
+         }, '-=0.5')
 
     })
 

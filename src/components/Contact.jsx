@@ -12,7 +12,8 @@ const Contact = () => {
         const timeline = gsap.timeline({
             scrollTrigger: {
                 trigger: '#contact',
-                start: 'top center',
+                start: 'top bottom',
+                scrub: true,
             },
             ease: 'power1.inOut',
         })
@@ -35,10 +36,10 @@ const Contact = () => {
                 ease: 'power1.inOut' 
             })
             .to('#f-left-leaf', { 
-                y: '-50', 
+                y: '50', 
                 duration: 1, 
                 ease: 'power1.inOut' 
-            }, '<')
+            }, )
         })
 
   return (
